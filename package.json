@@ -1,0 +1,23 @@
+
+{
+  "name": "vorax-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "VORAX BOT - WhatsApp Connection System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "pino": "^9.6.0"
+  }
+}
